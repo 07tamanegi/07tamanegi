@@ -17,4 +17,3 @@ I'm high school student passionate about programming, electronics, ham radio.
 
 ![GitHub Stats Card](https://github-stats-extended.vercel.app/api?username=07tamanegi)
 ![Top Languages Card (Compact layout)](https://github-stats-extended.vercel.app/api/top-langs/?username=07tamanegi&layout=compact)
-
