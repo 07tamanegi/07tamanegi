@@ -2,8 +2,6 @@
 
 I'm high school student passionate about programming, electronics, ham radio.
 
-**Languages**
-
 [![My Skills](https://skillicons.dev/icons?i=c,cpp,py,swift,html,css,js,discordjs,lua)](https://skillicons.dev)
 
 ![GitHub Stats Card](https://github-stats-extended.vercel.app/api?username=07tamanegi)
